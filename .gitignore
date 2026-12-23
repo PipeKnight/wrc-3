@@ -1,0 +1,14 @@
+/local/
+__pycache__/
+*.py[cod]
+*.iso
+*.bin
+*.elf
+*.irx
+*.ps2
+*.ppm
+*.log
+*.state
+*.7z
+*.zip
+unit_*.cpp

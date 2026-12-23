@@ -1,0 +1,13 @@
+# Acceptance
+
+All items are open unless a dated entry in STATUS.md records the evidence.
+
+- [ ] Disc recognised by contents; an unrelated or truncated disc is rejected
+- [ ] Boots to the title and menu with repeatable captures
+- [ ] Gravel stage: finish, pace notes match corners, splits agree with the classification
+- [ ] Tarmac stage: the same
+- [ ] Profile and result survive a full restart
+- [ ] Speech, engine, effects and movie audio; no underruns (needs an exclusive window)
+- [ ] Classic pad, analog triggers, wheel and pedals through the guest pad protocol
+- [ ] Vulkan renderer matches the software renderer at 1×; higher scales; 16:9
+- [ ] Windows, Linux and macOS packages; Easy Setup; RecompLauncher score of at least 5/6
