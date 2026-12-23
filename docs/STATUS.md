@@ -1,5 +1,37 @@
 # WRC 3 — status
 
+## 2026-12-24 · Finishes a 3.5 km gravel stage
+
+Quick Race, Cyprus SS9 Kellaki/Foinikaria, driven from the start line to the finish by `tools/pilot.py` with pad input
+only: **03:35.09**. It runs in two parts joined by a saved state (frames 4551–9600 and 9601–18000), Vulkan renderer,
+0 misses. Capture hashes: [first part](../tests/cyprus-finish-a.sha256), [second part](../tests/cyprus-finish-b.sha256);
+the finished drive has not been repeated yet.
+
+- **Steering.** The stage path lies in guest memory: a descriptor {3, count, pointer} and 32-byte records (x, y, z, 1.5,
+  side vector) 5 m apart. Here 712 points, 3,551 m. The car stayed within 3.4 m of it up to the finish.
+- **Splits.** The game shows its lead over the 10:00.00 target: 1:12.20, 2:23.79, 3:40.54, 5:02.15 and 6:24.91 at the
+  finish; 10:00.00 − 6:24.91 = 3:35.09, the time shown. If the target is split evenly (an assumption), the
+  intermediate times are 0:47.80, 1:36.21, 2:19.46 and 2:57.85, each inside the 25 frames in which its split appeared.
+  Quick Race has no classification of rivals, so that comparison is still open.
+- **Pace notes.** `tools/notes.py` sets the icons beside the corners of the path. Checked by eye every 50 frames over the
+  whole stage: no icon contradicts the direction or severity of its corner. Three bends have no icon of their own: two
+  short left kinks (42° at 1,549 m, 20° at 2,522 m) and a left at 3,136 m straight after a left hairpin.
+- **Stage clock runs 5% slow.** It counts whole milliseconds and gains 19 per 50 Hz frame, while the speedometer agrees
+  with 20. The game computes `(int)(1000.0f * dt)` (e.g. `0x19D898`); dt = 0.02f is 0.01999999955, and a multiplication
+  that rounds towards zero gives 19.999998, hence 19. By this arithmetic a console would show the same. There is no
+  console recording to confirm it. The port leaves it alone.
+- **Sound.** The mix was recorded for the whole drive (269 s, 48 kHz): no silent gap over 5 ms, up to 0.12% of the
+  samples per channel pair at full scale. Nobody has listened to it, and left and right are nearly equal
+  (correlation 0.96–0.99); speech is not identified.
+- **Renderers.** From one state with the same pad input, 1,000 frames: driver logs identical; in 20 picture pairs at
+  most 0.41% of the pixels differ by more than 16 levels, and the share above 64 levels rounds to 0.00%.
+- **Name entry** for the hi-score and the replay menu work; on leaving, the game asks to format the new card.
+
+**Open.** The save test (hi-score after a restart), a classification with rivals, a finished tarmac stage, a second
+identical drive. Not tested: speed, controllers, other languages, listening to the sound.
+
+**Next.** Save, restart, then two stages of a rally in a row and check that the times add up.
+
 ## 2026-12-23 · Drives a gravel and a tarmac stage
 
 **Disc.** `SCES-51684` v1.01 PAL, 32 files, ISO SHA-256
@@ -21,8 +53,3 @@ game are not measured. No dispatch misses in the runs below.
 
 **Fixed.** Large dark polygons covered the stage until `PS2_VU_DEFER_XGKICK=1` was set. The same saved state with
 the setting off and on ended on the same cycle. `tools/probe.py` now sets it.
-
-**Open.** Neither stage has been finished: split times, the classification and whether pace notes match the corners
-are not checked. Not tested: saves, sound output, software renderer, speed, controllers, other languages.
-
-**Next.** Steer a full stage, then compare splits with the final classification.
