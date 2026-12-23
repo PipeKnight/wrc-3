@@ -3,7 +3,7 @@
 All items are open unless a dated entry in STATUS.md records the evidence.
 
 - [ ] Disc recognised by contents; an unrelated or truncated disc is rejected
-- [ ] Boots to the title and menu with repeatable captures
+- [x] Boots to the title and menu with repeatable captures (2026-12-23, Vulkan, server only)
 - [ ] Gravel stage: finish, pace notes match corners, splits agree with the classification
 - [ ] Tarmac stage: the same
 - [ ] Profile and result survive a full restart

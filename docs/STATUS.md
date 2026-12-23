@@ -20,17 +20,19 @@ the finished drive has not been repeated yet.
   with 20. The game computes `(int)(1000.0f * dt)` (e.g. `0x19D898`); dt = 0.02f is 0.01999999955, and a multiplication
   that rounds towards zero gives 19.999998, hence 19. By this arithmetic a console would show the same. There is no
   console recording to confirm it. The port leaves it alone.
-- **Sound.** The mix was recorded for the whole drive (269 s, 48 kHz): no silent gap over 5 ms, up to 0.12% of the
-  samples per channel pair at full scale. Nobody has listened to it, and left and right are nearly equal
+- **Sound.** The mix was recorded for the whole drive (269 s, 48 kHz): no silent gap over 5 ms, about 0.11% of the
+  samples at full scale. Nobody has listened to it, and left and right are nearly equal
   (correlation 0.96–0.99); speech is not identified.
 - **Renderers.** From one state with the same pad input, 1,000 frames: driver logs identical; in 20 picture pairs at
   most 0.41% of the pixels differ by more than 16 levels, and the share above 64 levels rounds to 0.00%.
-- **Name entry** for the hi-score and the replay menu work; on leaving, the game asks to format the new card.
+- **Save and restart.** Leaving the event, the game offered to format the blank card, formatted it and saved without
+  further questions. A new process from power-on with that card lists Cyprus SS9 as 03:35.09 BFJ under Hi-Scores
+  ([15 captures](../tests/hi-score-reload.sha256), software renderer).
 
-**Open.** The save test (hi-score after a restart), a classification with rivals, a finished tarmac stage, a second
+**Open.** A rally saved between stages, a classification with rivals, a finished tarmac stage, a second
 identical drive. Not tested: speed, controllers, other languages, listening to the sound.
 
-**Next.** Save, restart, then two stages of a rally in a row and check that the times add up.
+**Next.** Two stages of a Single Rally in a row: check that the times add up.
 
 ## 2026-12-23 · Drives a gravel and a tarmac stage
 
