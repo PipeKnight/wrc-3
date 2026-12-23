@@ -11,7 +11,7 @@ the game starts in English with a language selection. No independent retail hash
 the game is translated while it runs. Coverage, rejected seeds and unsupported instructions of the unpacked
 game are not measured. No dispatch misses in the runs below.
 
-**Observed.** Headless software renderer, scripted pad, blank card.
+**Observed.** Headless, Vulkan renderer on the RTX 4000 at 1×, scripted pad, blank card.
 - Logos, language, title, intro film, main menu ([boot](../tests/boot.sha256), 30 captures).
 - Quick Race: Cyprus SS9 Kellaki/Foinikaria, 3.5 km, gravel ([12 captures](../tests/cyprus-ss9.sha256), frames 4552–5150).
 - Time Trial: class, car, driver, rally, stage and setup menus, then Monte Carlo SS1 Prunières/Embrun, 9.4 km, an
@@ -23,6 +23,6 @@ game are not measured. No dispatch misses in the runs below.
 the setting off and on ended on the same cycle. `tools/probe.py` now sets it.
 
 **Open.** Neither stage has been finished: split times, the classification and whether pace notes match the corners
-are not checked. Not tested: saves, sound output, hardware renderer, speed, controllers, other languages.
+are not checked. Not tested: saves, sound output, software renderer, speed, controllers, other languages.
 
 **Next.** Steer a full stage, then compare splits with the final classification.
