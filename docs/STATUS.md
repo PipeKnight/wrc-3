@@ -1,5 +1,12 @@
 # WRC 3 — status
 
+## 2026-12-24 · Deferred kicks stay on
+
+`vu-kick-store.patch` delays a kick only when the next instruction pair stores to memory. With that rule alone
+(`PS2_VU_DEFER_XGKICK=0`) streaks of torn geometry cross both timing scenes; with the game's setting `1` they are gone. The two
+settings differ in all 12 captures; in the worst one 81 % of the pixels are off by more than 16 of 255. Compiled and interpreted
+vector code agree bit for bit under the store rule, so the compiler is not the cause. Both patches stay, the setting stays `1`.
+
 ## 2026-12-24 · Timing without SDL's own picture
 
 Without a screen SDL draws every picture again on the processor, on the graphics thread. `tools/perf.py` now switches that off
