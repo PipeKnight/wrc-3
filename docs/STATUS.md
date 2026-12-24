@@ -1,5 +1,24 @@
 # WRC 3 — status
 
+## 2026-12-24 · A whole rally, from the first start line to the final result
+
+Single Rally, Novice, Monte Carlo: three stages, every one driven with pad input only, final result 17th and last.
+
+| Stage | Time |
+| --- | --- |
+| SS1 | 10:21.05 |
+| SS2 Faye/Plan de Vitrolles | 09:19.51 |
+| SS3 Selonnet/Bréziers | 10:51.58 |
+| Rally standings, day 3 | **30:32.14**, the exact sum |
+
+- SS3: 9.3 km, [364 captures](../tests/monte-carlo-ss3-finish.sha256), 0 misses, at most 3.5 m off the path. Its five splits add up, and so
+  does the leader's 5:45.09 + 5:06.49.
+- Rivals: of the eight whose earlier total was on screen, six add up to the hundredth. Grönholm is 0.01 s over, Mäkinen 0.01 s under.
+  Times kept more finely than they are shown would explain that; not checked.
+- After day 3 the game saves and returns to the main menu. It shows no podium or other closing scene in this mode.
+
+Build before the shared fixes, software renderer. The championship has not been played.
+
 ## 2026-12-24 · Speed with compiled VU0 programs
 
 Otherwise idle machine, E-cores only, RTX 4000 SFF, without SDL's own picture, 494 frames per run (`tools/perf.py`). Full speed is

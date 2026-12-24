@@ -7,6 +7,7 @@ All items are open unless a dated entry in STATUS.md records the evidence.
 - [ ] Gravel stage: finish, pace notes match corners, splits agree with the classification
 - [ ] Tarmac stage: the same
 - [x] Result and a rally in progress survive a full restart (2026-12-24, server only)
+- [x] A whole rally (three stages) to its final result; the times add up (2026-12-24, server only)
 - [ ] Speech, engine, effects and movie audio; no underruns (needs an exclusive window)
 - [ ] Classic pad, analog triggers, wheel and pedals through the guest pad protocol
 - [ ] Vulkan renderer matches the software renderer at 1×; higher scales; 16:9
