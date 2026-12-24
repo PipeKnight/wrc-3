@@ -19,6 +19,8 @@ renderer drawn only around captures, 0 misses ([358 captures](../tests/monte-car
 - **Splits agree with the classification.** The five sectors 2:20.33, 2:00.59, 1:57.21, 1:52.46 and 2:10.46 add up to
   10:21.05. At every split the leader's time plus the gap shown equals the running sum (1:14.57 + 1:05.76, 2:18.14 +
   2:02.78, 3:14.37 + 3:03.76, 4:11.82 + 3:58.77, 5:15.39 + 5:05.66). The rally standings list 5:15.39 and 10:21.05.
+- **Pace notes, coarse.** One picture every 200 frames against the path: all hairpins and square corners are called on the
+  right side. Two gentle calls, near 6,690 m and 7,690 m, could not be matched to a bend at this spacing.
 - **Rally save.** "Save & Continue" after SS1 wrote Game File 1. A new process from power-on loads it (Single Rally,
   Novice, Monaco, Faye/Plan de Vitrolles) and starts SS2 ([hashes](../tests/rally-load.sha256)).
 
@@ -56,7 +58,7 @@ the finished drive has not been repeated yet.
   further questions. A new process from power-on with that card lists Cyprus SS9 as 03:35.09 BFJ under Hi-Scores
   ([15 captures](../tests/hi-score-reload.sha256), software renderer).
 
-**Open.** A second identical drive, the pace notes of SS2. Not tested: speed, controllers, other languages, listening to the sound.
+**Open.** A second identical drive, the pace notes of SS2 and of the gentle bends of SS1. Not tested: speed, controllers, other languages, listening to the sound.
 
 **Next.** A whole rally to its final result; other modes.
 
