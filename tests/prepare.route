@@ -1,0 +1,11 @@
+# FRAME:BUTTON:FRAMES. Language, title, main menu, Quick Race: Cyprus SS9 Kellaki/Foinikaria starts at frame 4552.
+1150:cross:12
+2000:start:12
+2600:cross:12
+3200:cross:12
+# Full throttle down the first straight and off the road, then back and on again.
+4560:cross:1400
+6000:square:200
+6250:cross:900
+7300:start:12
+7500:start:12
