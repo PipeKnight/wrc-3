@@ -1,7 +1,7 @@
 {
  "name": "wrc-3",
  "program": "SCES_516.84",
- "image": "~/recomp/discs/wrc-3/image/wrc3.iso",
+ "image": "local/disc.iso",
  "scenes": {
   "start": {
    "state": "local/qa/state/checkpoint.state",
