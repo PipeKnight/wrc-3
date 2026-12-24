@@ -25,6 +25,11 @@ the finished drive has not been repeated yet.
   (correlation 0.96–0.99); speech is not identified.
 - **Renderers.** From one state with the same pad input, 1,000 frames: driver logs identical; in 20 picture pairs at
   most 0.41% of the pixels differ by more than 16 levels, and the share above 64 levels rounds to 0.00%.
+- **Deferred kick and car models.** Kaido Battle 2 lost body panels with the same rule, so `PS2_VU_DEFER_XGKICK` 0 and 1 were
+  compared here from the same states and input, software renderer, interpreted vector code. Showroom (Lancer, 5
+  frames): complete car, no difference. Cyprus intro and start line (Fabia; frames 3500, 3700, 3800 and 4600 looked at):
+  with 0 stretched polygons cover the scene, with 1 they are gone and no panel is missing. The switch stays on. A white
+  sliver on the rear bumper at the start line appears with both settings (open, cause unknown).
 - **Save and restart.** Leaving the event, the game offered to format the blank card, formatted it and saved without
   further questions. A new process from power-on with that card lists Cyprus SS9 as 03:35.09 BFJ under Hi-Scores
   ([15 captures](../tests/hi-score-reload.sha256), software renderer).
