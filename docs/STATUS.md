@@ -1,5 +1,20 @@
 # WRC 3 — status
 
+## 2026-12-24 · Speed with compiled VU0 programs
+
+Otherwise idle machine, E-cores only, RTX 4000 SFF, without SDL's own picture, 494 frames per run (`tools/perf.py`). Full speed is
+50 fps. Threads in ms of processor time per frame, eight cores.
+
+| Scene, scale | Average fps, 8 / 2 cores | 1 % low, 8 / 2 cores | Graphics | Emulation | VU1 |
+| --- | --- | --- | --- | --- | --- |
+| Start, 1× | 35.3 / 29.7 | 28.5 / 20.0 | 21.9 | 13.9 | 15.6 |
+| Start, 2× | 26.5 / 23.5 | 21.8 / 17.2 | 30.1 | 14.0 | 18.6 |
+| Crowd, 1× | 40.1 / 39.8 | 32.1 / 26.2 | 21.3 | 12.7 | 15.0 |
+| Crowd, 2× | 38.9 / 23.9 | 33.4 / 17.2 | 24.0 | 9.6 | 15.9 |
+
+Not at full speed on these cores. Emulation and VU1 fit into the 20 ms of a frame, the graphics thread does not. The crowd scene at
+2× on eight cores shows less emulation time than at 1×, which the scale cannot explain; treat that row with caution.
+
 ## 2026-12-24 · VU0 programs compiled, taken from the player's disc
 
 The runner compiles VU1 programs while playing but interpreted every VU0 program. The game keeps three of them in one 4 KiB block;
