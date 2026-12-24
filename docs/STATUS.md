@@ -1,5 +1,17 @@
 # WRC 3 — status
 
+## 2026-12-24 · First rally stage on tarmac, saved and loaded again
+
+Single Rally, Novice, Monte Carlo, Lancer Evo VIII, A. McRae. SS1 Prunières/Embrun (9.4 km, tarmac with snow) from the
+start line to the finish with pad input only: **10:21.05**, 17th and last. Frames 10201–46000 in one run, software
+renderer drawn only around captures, 0 misses ([358 captures](../tests/monte-carlo-ss1-finish.sha256)); not repeated yet.
+
+- **Splits agree with the classification.** The five sectors 2:20.33, 2:00.59, 1:57.21, 1:52.46 and 2:10.46 add up to
+  10:21.05. At every split the leader's time plus the gap shown equals the running sum (1:14.57 + 1:05.76, 2:18.14 +
+  2:02.78, 3:14.37 + 3:03.76, 4:11.82 + 3:58.77, 5:15.39 + 5:05.66). The rally standings list 5:15.39 and 10:21.05.
+- **Rally save.** "Save & Continue" after SS1 wrote Game File 1. A new process from power-on loads it (Single Rally,
+  Novice, Monaco, Faye/Plan de Vitrolles) and starts SS2 ([hashes](../tests/rally-load.sha256)).
+
 ## 2026-12-24 · Finishes a 3.5 km gravel stage
 
 Quick Race, Cyprus SS9 Kellaki/Foinikaria, driven from the start line to the finish by `tools/pilot.py` with pad input
@@ -34,10 +46,9 @@ the finished drive has not been repeated yet.
   further questions. A new process from power-on with that card lists Cyprus SS9 as 03:35.09 BFJ under Hi-Scores
   ([15 captures](../tests/hi-score-reload.sha256), software renderer).
 
-**Open.** A rally saved between stages, a classification with rivals, a finished tarmac stage, a second
-identical drive. Not tested: speed, controllers, other languages, listening to the sound.
+**Open.** A rally saved between stages, a second identical drive. Not tested: speed, controllers, other languages, listening to the sound.
 
-**Next.** Two stages of a Single Rally in a row: check that the times add up.
+**Next.** Finish SS2 and check that both stages add up in the standings.
 
 ## 2026-12-23 · Drives a gravel and a tarmac stage
 
