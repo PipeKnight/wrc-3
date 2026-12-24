@@ -1,5 +1,15 @@
 # WRC 3 — status
 
+## 2026-12-24 · Two rally stages in a row; the times add up
+
+SS2 Faye/Plan de Vitrolles, driven from the rally save loaded after a full restart, start line to finish with pad input only:
+**09:19.51** ([372 captures](../tests/monte-carlo-ss2-finish.sha256), 0 misses).
+
+- Sectors 2:02.20, 1:52.92, 1:42.85, 1:49.84 and 1:51.70 add up to 9:19.51; leader 5:16.19 + gap 4:03.32 gives the same.
+- **Rally standings after SS2: 19:40.56 = 10:21.05 + 9:19.51**, so SS1 survived save and restart. Of the 17 totals 15
+  equal the sum of the two stage tables; Burns and Märtin are 0.01 s off, as rounding whole milliseconds allows
+  ([hashes](../tests/monte-carlo-standings.sha256)).
+
 ## 2026-12-24 · First rally stage on tarmac, saved and loaded again
 
 Single Rally, Novice, Monte Carlo, Lancer Evo VIII, A. McRae. SS1 Prunières/Embrun (9.4 km, tarmac with snow) from the
@@ -46,9 +56,9 @@ the finished drive has not been repeated yet.
   further questions. A new process from power-on with that card lists Cyprus SS9 as 03:35.09 BFJ under Hi-Scores
   ([15 captures](../tests/hi-score-reload.sha256), software renderer).
 
-**Open.** A rally saved between stages, a second identical drive. Not tested: speed, controllers, other languages, listening to the sound.
+**Open.** A second identical drive, the pace notes of SS2. Not tested: speed, controllers, other languages, listening to the sound.
 
-**Next.** Finish SS2 and check that both stages add up in the standings.
+**Next.** A whole rally to its final result; other modes.
 
 ## 2026-12-23 · Drives a gravel and a tarmac stage
 
