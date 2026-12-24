@@ -1,5 +1,11 @@
 # WRC 3 — status
 
+## 2026-12-24 · Timing without SDL's own picture
+
+Without a screen SDL draws every picture again on the processor, on the graphics thread. `tools/perf.py` now switches that off
+(`PS2_NO_SDL_PICTURE=1`; needs `no-sdl-picture.patch`, `--sdl-picture` leaves it on). Every timing or profile up to 24 December,
+11:08, includes this cost. None of WRC 3 was taken on an idle machine yet.
+
 ## 2026-12-24 · Shared fixes of the sibling projects taken over
 
 30 more patches at the end of [order.txt](../patches/order.txt): sound (reverb state, jitter, resume, quick menu), window and
