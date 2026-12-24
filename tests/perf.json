@@ -1,0 +1,21 @@
+{
+ "name": "wrc-3",
+ "program": "SCES_516.84",
+ "image": "~/recomp/discs/wrc-3/image/wrc3.iso",
+ "scenes": {
+  "start": {
+   "state": "local/qa/state/checkpoint.state",
+   "first": 4550,
+   "inputs": "tests/perf-start.inputs",
+   "every": 50,
+   "reference": "local/qa/drive-soft/SHA256SUMS"
+  },
+  "crowd": {
+   "state": "local/qa/perf-crowd/checkpoint.state",
+   "first": 14900,
+   "inputs": "tests/perf-crowd.inputs",
+   "every": 50,
+   "reference": "local/qa/perf-crowd-ref/SHA256SUMS"
+  }
+ }
+}
