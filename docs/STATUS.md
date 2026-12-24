@@ -1,5 +1,23 @@
 # WRC 3 — status
 
+## 2026-12-24 · Shared fixes of the sibling projects taken over
+
+30 more patches at the end of [order.txt](../patches/order.txt): sound (reverb state, jitter, resume, quick menu), window and
+first picture, pad (shoulders under trigger layout, load, focus), vector unit, state files, SSE4.1, held textures. Square and
+Triangle had no key on the keyboard; they are now B and Z. `iop-start-args` copies the start arguments of an IOP thread to its stack, after
+ps2-native-recomp 9b54f04f by ripsnort (MIT). `decode-index` is new: a table instead of a linear search for shared texture
+decodes, 121,134 random look-ups equal the old search.
+
+- **Race pictures.** The two timing scenes (stage start, crowd; 20 captures) are bit for bit the same as before without
+  `texel-rounding`. That patch alone changes pixels: at most 8 of 255 at the start, at most 0.01 % of the pixels in the crowd
+  scene.
+- **Menus and card.** Cold boot, rally load from the card and the standings after SS2 repeat, with the same small pixel changes.
+  The standings run has the same cycle count; the cold boot differs by 21 cycles of 40 billion, cause not traced.
+- **Self-tests** (`tools/selftest.sh`): saved reverb step sample-exact, 108 IOP thread checks, pad 79 (classic), 90 (racing
+  triggers) and 22 (wheel), 0 failed.
+- Not taken: `pad-pedal-range` and multitap (not examined for this game). Achievements: the patch lies in the folder but was
+  never applied, so there are none.
+
 ## 2026-12-24 · Two rally stages in a row; the times add up
 
 SS2 Faye/Plan de Vitrolles, driven from the rally save loaded after a full restart, start line to finish with pad input only:
