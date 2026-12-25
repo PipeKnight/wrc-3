@@ -1,5 +1,20 @@
 # WRC 3 — status
 
+## 2026-12-25 · Release 0.1.0 checked from its published files
+
+Version 0.1.0 is built from commit `40e4fca`. All six packages match `SHA256SUMS` and hold the same 249 runtime sources and 11 support files.
+
+**The Linux AppImage with the real disc image,** on a server that was busy with other work:
+
+- A wrong file is refused, and the message names it. Setup needed 35 minutes and 194 MB; an earlier run of the same setup needed 9 min 38 s.
+  13 of the 35 minutes went into preparing the start of a stage.
+- The game starts with the defaults and with each of the seven choices of the RecompLauncher profile. The card and `keys.ini` are where the profile says.
+- The finished runner went from power-on through the menu into Cyprus SS9 and drove there: 80 captures with the software renderer, all identical with
+  the test build, 0 misses.
+
+**Not run:** the Windows and macOS packages. Their contents, icons and version were inspected. The comparisons on a graphics card are older and were made
+with the test build.
+
 ## 2026-12-25 · Release 0.1.0: setup from the disc, 21 new patches
 
 **Setup.** With the finished AppImage and the real disc image, on a busy server and eight efficiency cores: 9 min 38 s, 194 MB. A wrong file is

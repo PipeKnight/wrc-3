@@ -8,7 +8,7 @@ I tested this build with programs that press the buttons, on Linux. **Nobody has
 - **Linux x64:** run the AppImage, or extract the tarball and run `WRC3/AppRun`.
 - **Apple Silicon, macOS 15+:** open the DMG and copy WRC3 to Applications. The ZIP contains the same app and the RecompLauncher profile. The app is ad-hoc signed.
 
-Linux and macOS need [build tools](https://github.com/PipeKnight/wrc-3/blob/v0.1.0/README.md#download-and-play). Windows downloads its tools on first use, about 320 MB. Setup compiles the game on your computer and prepares the start of a stage. That took about 10 minutes on a busy test machine with slow cores. Keep the disc image available for play.
+Linux and macOS need [build tools](https://github.com/PipeKnight/wrc-3/blob/v0.1.0/README.md#download-and-play). Windows downloads its tools on first use, about 320 MB. Setup compiles the game on your computer and prepares the start of a stage. That took between 10 and 35 minutes on a test machine with slow cores that was busy with other work. Keep the disc image available for play.
 
 ### Controls
 

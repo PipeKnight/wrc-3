@@ -3,7 +3,7 @@
 An independent port of WRC 3 (Evolution Studios, 2003) for PlayStation 2. It compiles the game on your computer from your own disc
 and runs it in a window. It works with the European disc `SCES-51684` only.
 
-Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page from v0.1.0 on. **Nobody has played the port by hand yet**;
+Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page; the newest version is 0.1.0. **Nobody has played the port by hand yet**;
 the table below says what was tested and how.
 
 No game data is included. You need an image of your own disc (`.iso`).
@@ -32,7 +32,7 @@ the RecompLauncher profile covers.
 | Linux x64 | `WRC3-Linux-x64.AppImage` or `.tar.gz` | Python 3.10+, Clang, CMake, Ninja, curl, SDL2 development files |
 | macOS 15 or later, Apple Silicon | `WRC3-macOS-arm64.dmg`, or the `.zip` for RecompLauncher | the same, for example `brew install cmake ninja sdl2` and Xcode's command line tools |
 
-Start it and choose your disc image. The first start builds the game, which took about 10 minutes on a busy test machine with slow cores and needs about 200 MB, on Windows
+Start it and choose your disc image. The first start builds the game, which took between 10 and 35 minutes on a test machine with slow cores that was busy with other work. It needs about 200 MB, on Windows
 about 1.2 GB more for the tools. Later starts go straight to the game. Memory card, keys, quick saves and logs are kept in the data folder:
 `%LOCALAPPDATA%\WRC3Recomp`, `~/.local/share/WRC3Recomp` or `~/Library/Application Support/WRC3Recomp`.
 
