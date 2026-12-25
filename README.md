@@ -16,7 +16,7 @@ Everything was tested with programs that press the buttons, on Linux and without
 | --- | --- |
 | Seen working | A whole Single Rally on Novice: Monte Carlo, three stages, with saving between the days, up to the final result. A quick race in Cyprus. Time Trial. A rally and a time loaded from the memory card after a restart |
 | Setup | From the Linux AppImage with a real disc image, and a start with each setting for RecompLauncher |
-| Speed | **Fast enough at normal resolution with four weak cores or more, still too slow with two and at 2x.** The game needs 50 frames per second. On four or eight efficiency cores of an i5-13500 with a strong graphics card, the start of a stage and a crowded place reached about 60. Two of these cores reached about 50 with drops to about 32. At 2x eight cores reached 43 |
+| Speed | **Fast enough at normal resolution and at 2x with four weak cores, apart from short drops at 2x. Too slow at 3x and 4x, and with two weak cores.** The game needs 50 frames per second. At the start of a stage, four efficiency cores of an i5-13500 with a strong graphics card average 106 at normal resolution, 73 at 2x, 56 at 3x and 43 at 4x. Two of these cores average 64 at normal resolution and drop to 43. Measured with the coming version 0.1.1; 0.1.0 is slower, at 2x by about a fifth |
 | Not tested by hand | Screen, sound and films, real controllers and wheels |
 | Not tested with a disc | A real Windows PC and a Mac. There the packages were only built, and tested with a made-up program |
 | Not played | The championship, the other rallies, two players, higher difficulties, other languages |

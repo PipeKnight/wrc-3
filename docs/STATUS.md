@@ -1,5 +1,22 @@
 # WRC 3 — status
 
+## 2026-12-25 · Speed at 1x to 4x on an idle machine
+
+State for 0.1.1 with `strip-blocks.patch`, start of a stage, 300 pictures a run, no speed limit, efficiency cores of an i5-13500, strong graphics card. The picture goes
+straight from the card into a small window. Pictures a second on average, and the slowest 5 % in brackets; 50 are needed:
+
+| Resolution | 2 cores | 4 cores | 8 cores |
+| --- | --- | --- | --- |
+| 1x | 64 (43) | 106 (68) | 106 (65) |
+| 2x | 51 (35) | 73 (47) | 73 (46) |
+| 3x | 42 (32) | 56 (37) | 57 (36) |
+| 4x | 41 (29) | 43 (31) | 43 (31) |
+
+- **Gain of the strip blocks** on eight cores: 1x 93 to 106, 2x 59 to 73. One run each, off and on in the same session.
+- **Graphics card:** 5, 7, 12 and 17 ms a picture at 1x to 4x, every command timed by itself. At 4x that alone is close to the 20 ms of a picture.
+- **Two cores** are the limit by themselves: all threads together need more than the two have.
+- **Not comparable with the section on 0.1.0 below:** there every picture was copied back from the card, which a real window does not do.
+
 ## 2026-12-25 · Triangle strips in blocks
 
 `strip-blocks.patch`: the drawing thread takes many short strips together and sets up eight triangles at a time, instead of one triangle after the other.
@@ -8,7 +25,7 @@ Nothing in it is about this game. `PS2_STRIP_BLOCKS=0` turns it off.
 - **Same results.** 18 million triangles (`ps2drawsetuptest`) equal the scalar arithmetic, compiled with AVX2, SSE4.1 and SSE2. On the graphics card, both timing scenes
   with the blocks off and on, 102 frames each at 1x and at 2x: every shape record and batch is the same, and so are all 20 pairs of pictures.
 - **Coverage.** In a frame at the start of a stage half of the triangles drawn go through blocks. The others do not come as such strips.
-- **Not checked:** 3x and 4x, other places than these two, Windows and macOS. The gain in speed is not measured yet.
+- **Not checked:** 3x and 4x, other places than these two, Windows and macOS.
 
 ## 2026-12-25 · Speed of 0.1.0 on an idle machine
 

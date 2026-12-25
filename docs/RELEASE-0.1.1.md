@@ -4,15 +4,18 @@ In preparation, not released. Changes since [0.1.0](RELEASE-0.1.0.md):
 
 - The drawing thread takes many short triangle strips together. The picture stays the same.
 
-## Speed of 0.1.0, measured again
+## Speed
 
-The notes of 0.1.0 say that eight weak cores reach 35 of the 50 pictures a second. That was measured with a slightly earlier build on a machine that was busy with
-other work, and it is too low. Measured with 0.1.0 on the same machine while it was idle (efficiency cores of an i5-13500, strong graphics card), in pictures a second:
+Measured at the start of a stage on an idle machine with efficiency cores of an i5-13500 and a strong graphics card. The game needs 50 pictures a second. Average, and the
+slowest 5 % in brackets:
 
-| Scene | 2 cores | 4 cores | 8 cores |
+| Resolution | 2 cores | 4 cores | 8 cores |
 | --- | --- | --- | --- |
-| Start of a stage, normal resolution | 48 to 51, drops to 32 | 67 | 60 to 63 |
-| Crowded place, normal resolution | 47, drops to 34 | 62 | 59 |
-| Start of a stage, 2x | not measured | not measured | 43 |
+| 1x | 64 (43) | 106 (68) | 106 (65) |
+| 2x | 51 (35) | 73 (47) | 73 (46) |
+| 3x | 42 (32) | 56 (37) | 57 (36) |
+| 4x | 41 (29) | 43 (31) | 43 (31) |
 
-So the game is fast enough at normal resolution with four such cores. **Two weak cores and 2x are still too slow.**
+On eight of these cores the new way of drawing brings 93 to 106 pictures a second at 1x, and 59 to 73 at 2x.
+
+**Still too slow:** 3x and 4x on such cores, and two cores at every resolution when much is on the screen.
