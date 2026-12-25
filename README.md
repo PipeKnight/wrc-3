@@ -3,7 +3,7 @@
 An independent port of WRC 3 (Evolution Studios, 2003) for PlayStation 2. It compiles the game on your computer from your own disc
 and runs it in a window. It works with the European disc `SCES-51684` only.
 
-**There is no release yet and nothing to download.** The packages are only being prepared. Nobody has played the port by hand;
+Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page from v0.1.0 on. **Nobody has played the port by hand yet**;
 the table below says what was tested and how.
 
 No game data is included. You need an image of your own disc (`.iso`).
@@ -15,8 +15,8 @@ Everything was tested with programs that press the buttons, on Linux and without
 | | |
 | --- | --- |
 | Seen working | A whole Single Rally on Novice: Monte Carlo, three stages, with saving between the days, up to the final result. A quick race in Cyprus. Time Trial. A rally and a time loaded from the memory card after a restart |
-| Setup | Not yet tested with a real disc |
-| Speed | **Slow.** At the start of a stage a test machine with weak cores reached 35 of the 50 frames per second at normal resolution |
+| Setup | From the Linux AppImage with a real disc image, and a start with each setting for RecompLauncher |
+| Speed | **Slow.** At the start of a stage a test machine with weak cores reached 35 of the 50 frames per second at normal resolution, measured with a slightly earlier build |
 | Not tested by hand | Screen, sound and films, real controllers and wheels |
 | Not tested with a disc | A real Windows PC and a Mac. There the packages were only built, and tested with a made-up program |
 | Not played | The championship, the other rallies, two players, higher difficulties, other languages |
@@ -26,15 +26,14 @@ the RecompLauncher profile covers.
 
 ## Download and play
 
-These files will exist from v0.1.0 on.
-
 | System | File | Needed first |
 | --- | --- | --- |
 | Windows x64 | `WRC3-Windows-x64.exe`, or `WRC3-Easy-Setup-Windows-x64.zip` for RecompLauncher | nothing; the first start downloads the build tools |
 | Linux x64 | `WRC3-Linux-x64.AppImage` or `.tar.gz` | Python 3.10+, Clang, CMake, Ninja, curl, SDL2 development files |
 | macOS 15 or later, Apple Silicon | `WRC3-macOS-arm64.dmg`, or the `.zip` for RecompLauncher | the same, for example `brew install cmake ninja sdl2` and Xcode's command line tools |
 
-Start it and choose your disc image. The first start builds the game, which takes a while. Later starts go straight to the game. Memory card, keys, quick saves and logs are kept in the data folder:
+Start it and choose your disc image. The first start builds the game, which took about 10 minutes on a busy test machine with slow cores and needs about 200 MB, on Windows
+about 1.2 GB more for the tools. Later starts go straight to the game. Memory card, keys, quick saves and logs are kept in the data folder:
 `%LOCALAPPDATA%\WRC3Recomp`, `~/.local/share/WRC3Recomp` or `~/Library/Application Support/WRC3Recomp`.
 
 - **F1**, or Select and Start together, opens the menu: quick saves, picture, resolution, keys, quit.
