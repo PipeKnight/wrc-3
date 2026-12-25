@@ -1,5 +1,15 @@
 # WRC 3 — status
 
+## 2026-12-25 · Triangle strips in blocks
+
+`strip-blocks.patch`: the drawing thread takes many short strips together and sets up eight triangles at a time, instead of one triangle after the other.
+Nothing in it is about this game. `PS2_STRIP_BLOCKS=0` turns it off.
+
+- **Same results.** 18 million triangles (`ps2drawsetuptest`) equal the scalar arithmetic, compiled with AVX2, SSE4.1 and SSE2. On the graphics card, both timing scenes
+  with the blocks off and on, 102 frames each at 1x and at 2x: every shape record and batch is the same, and so are all 20 pairs of pictures.
+- **Coverage.** In a frame at the start of a stage half of the triangles drawn go through blocks. The others do not come as such strips.
+- **Not checked:** 3x and 4x, other places than these two, Windows and macOS. The gain in speed is not measured yet.
+
 ## 2026-12-25 · Speed of 0.1.0 on an idle machine
 
 `tools/perf.py`'s two scenes, 500 pictures each, no speed limit, efficiency cores of an i5-13500, strong graphics card, nothing else running. Middle picture rate,
