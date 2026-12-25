@@ -1,5 +1,19 @@
 # WRC 3 — status
 
+## 2026-12-25 · Speed of 0.1.0 on an idle machine
+
+`tools/perf.py`'s two scenes, 500 pictures each, no speed limit, efficiency cores of an i5-13500, strong graphics card, nothing else running. Middle picture rate,
+and the slowest 5 % in brackets:
+
+| Scene | 2 cores | 4 cores | 8 cores |
+| --- | --- | --- | --- |
+| start, 1x | 51 (34) and 48 (32, with a profiler) | 67 (52) | 63 (53) and 60 (52) |
+| crowd, 1x | 47 (34) | 62 (54) | 59 (54) |
+| start, 2x | – | – | 43 (37) |
+
+The build from before the 21 patches of 0.1.0 reached 38 on two cores and 45 on eight in the first scene. The drawing thread is the longest one (13 to 15 ms a
+picture at 1x, 21 at 2x), and more than half of its time goes into taking triangles apart one by one. **Still too slow:** two cores, and 2x.
+
 ## 2026-12-25 · Release 0.1.0 checked from its published files
 
 Version 0.1.0 is built from commit `40e4fca`. All six packages match `SHA256SUMS` and hold the same 249 runtime sources and 11 support files.
