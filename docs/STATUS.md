@@ -7,6 +7,9 @@
 that case. Both come from the owner's Initial D port. The whole setup (1,782 s on the busy test machine) and a start of 600 frames passed on Linux in a folder named `WRC: Rally (SD) & [2], it's 1`, with the computer's own build tools and a disc image `disc [1].iso`.
 A `#` in the path still fails with CMake 3.28, which refuses it itself; 3.31, the version that the setup downloads, accepts it.
 
+**Memory card.** A save wrote the whole 8 MB card file on the game's own thread. Now a second thread writes it, and the end of the program waits
+for it. In a test program the longest frame fell from 5.3 to 9.7 ms to 0.2 ms. WRC 3 saved its rally after SS2 with the old and the new code: the cards are byte for byte the same, so are all 71 compared pictures, and so is the card when the game is closed at one of four moments around the save. Drawn in software.
+
 ## 2026-12-26 · 0.1.2 published, and the trial of its files
 
 [Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
