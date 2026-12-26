@@ -21,6 +21,12 @@ programs are then interpreted, which is slower; that path was only tested with m
 | `SLPM-65583`, Japan; `SCES-52684` | public lists | another serial, refused |
 | `SCED-52141`, `SCES-52137` | public lists | demos, refused |
 
+**No empty console beside the game on Windows.** RecompLauncher starts the EXE without hiding its console, so an empty terminal window stood beside
+the game. With `--direct` and a console that nobody else uses, the EXE now lets go of it and passes messages and exit code on. Taken from the
+owner's Wangan Midnight and R: Racing Evolution ports. Tested under Wine with a stand-in for Python and the game, started as a launcher starts it: the console of the old
+EXE stood there to the end (6 s), that of the new one was gone after 0.1 s; output, errors and exit code arrived with both. Started from a terminal,
+the output and the exit code arrive as before. Not tested: a real Windows PC and RecompLauncher itself.
+
 ## 2026-12-26 · 0.1.2 published, and the trial of its files
 
 [Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
