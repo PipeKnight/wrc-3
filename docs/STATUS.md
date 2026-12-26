@@ -43,6 +43,8 @@ address is needed. Tested on the finished setup in a window on a 1600x900 screen
 
 Not tested: full screen, Windows and a Mac.
 
+**Straight to Game.** The profile says `"opens": "game"`. Started from the AppImage with `--direct`, the only window that ever appeared was the game's, after 0.7 s.
+
 ## 2026-12-26 · 0.1.2 published, and the trial of its files
 
 [Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
