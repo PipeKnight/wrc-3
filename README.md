@@ -1,13 +1,14 @@
 # WRC 3 Recomp
 
 An independent port of WRC 3 (Evolution Studios, 2003) for PlayStation 2. It compiles the game on your computer from your own disc
-and runs it in a window. It works with the European disc `SCES-51684`, version 1.01, only.
+and runs it in a window. It works with the European disc `SCES-51684` and was tested with version 1.01.
 
 Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page; the newest version is 0.1.2. **Nobody has played the port by hand yet**;
 the table below says what was tested and how.
 
-No game data is included. You need an image of your own disc (`.iso`). A version 2.00 exists under the same number and is not supported yet;
-the setup says which version it found.
+No game data is included. You need an image of your own disc (`.iso`). A version 2.00
+exists under the same number; nobody has tried it.
+Release 0.1.2 accepts only version 1.01. From 0.1.3 on the setup takes every version with this number and names an untested one in its log.
 
 ## What works, and what nobody has tested
 
