@@ -1,5 +1,15 @@
 # WRC 3 — status
 
+## 2026-12-26 · 0.1.2 published, and the trial of its files
+
+[Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
+
+- **Windows EXE** from GitHub, under Wine, with the real disc: accepted, the setup begins, another game is refused with its name and version. Wine does not run PowerShell, so the setup ends there at the
+  build tools. A whole setup on Windows is still untested.
+- **Update over 0.1.1** with the AppImage: 15 minutes; memory card and a changed `keys.ini` are the same bytes afterwards, the old build is gone. A saved rally on the old card loads and goes on with SS2. Pictures looked at.
+- **Without build tools.** With the programs of SteamOS's package list only, without `ar`, Python 3.12, a package of the same source: the tools were downloaded, the whole setup took 17 minutes, and a second start
+  used the finished build. Started in a window up to the language menu. With the computer's own tools nothing was downloaded; 13 minutes.
+
 ## 2026-12-26 · 0.1.2: Windows accepts the disc, and Linux needs no build tools
 
 Same patches as 0.1.1; only the launcher and the setup changed.
