@@ -133,3 +133,4 @@ fullscreen-guard.patch
 vu1-exact-madd.patch
 vu-program-order.patch
 any-folder.patch
+pad-layout.patch

@@ -27,6 +27,9 @@ owner's Wangan Midnight and R: Racing Evolution ports. Tested under Wine with a 
 EXE stood there to the end (6 s), that of the new one was gone after 0.1 s; output, errors and exit code arrived with both. Started from a terminal,
 the output and the exit code arrive as before. Not tested: a real Windows PC and RecompLauncher itself.
 
+**Controllers without a known layout.** A pad that SDL does not know by its model was ignored. It now gets the usual layout for its shape and joins at
+its first button press; a message on the picture says so (`patches/pad-layout.patch`, from the owner's Initial D port). The build and the controller tests (`ps2padtest` in the classic, racing trigger and wheel layouts, with SDL's virtual pads) passed. No real pad was tested.
+
 ## 2026-12-26 · 0.1.2 published, and the trial of its files
 
 [Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
