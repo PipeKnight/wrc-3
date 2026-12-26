@@ -39,9 +39,10 @@ address is needed. Tested on the finished setup in a window on a 1600x900 screen
 | Not resized by the player | 960x720, filled | 1280x720, filled | 960x720, filled |
 | Resized to 800x600 | filled | same size, picture 800x450 | filled |
 | Drawn by SDL (`--presentation sdl`) | 960x720, filled | 1280x720, filled | 960x720, filled |
+| Full screen | bars at the sides | 1600x900, filled | bars at the sides |
 | `PS2_GAME_FORMAT=0` | 960x720 | nothing changes | 960x720 |
 
-Not tested: full screen, Windows and a Mac.
+Not tested: a race in 16:9, Windows and a Mac.
 
 **Straight to Game.** The profile says `"opens": "game"`. Started from the AppImage with `--direct`, the only window that ever appeared was the game's, after 0.7 s.
 
