@@ -1,5 +1,12 @@
 # WRC 3 — status
 
+## 2026-12-26 · In work for 0.1.3
+
+**Folders with unusual names on Linux.** The setup failed when the data folder's path had characters such as `:`, `,` or `[` in it.
+`patches/any-folder.patch` quotes the paths in the runtime's build files, and downloaded build tools go to `~/.local/share/game-build-tools` in
+that case. Both come from the owner's Initial D port. The whole setup (1,782 s on the busy test machine) and a start of 600 frames passed on Linux in a folder named `WRC: Rally (SD) & [2], it's 1`, with the computer's own build tools and a disc image `disc [1].iso`.
+A `#` in the path still fails with CMake 3.28, which refuses it itself; 3.31, the version that the setup downloads, accepts it.
+
 ## 2026-12-26 · 0.1.2 published, and the trial of its files
 
 [Run 51930798480](https://github.com/PipeKnight/wrc-3/actions/runs/51930798480). Linux with an NVIDIA card; the computer was busy.
