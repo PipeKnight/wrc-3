@@ -8,8 +8,8 @@ import tempfile
 import zipfile
 
 GAME = "wrc-3"
-REV = "ddd3c2110cc079006f69af309e74f1ad96fc8ba4"
-SHA256 = "cbd699f13671ae88f19e075858d1178e23ddef108b7bbbc21601cbbbbaad06dd"
+REV = "b724a26b3ac9a54830e10246eeb8b5e3e5a48a86"
+SHA256 = "f2f1baf2471e8280789cdf983a52c4035b452b67329bec3035fdeb69f2b97a75"
 ROOT = Path(__file__).resolve().parents[1]
 NAME = f"ps2-native-recomp-{REV}"
 
