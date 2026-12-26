@@ -3,7 +3,7 @@
 An independent port of WRC 3 (Evolution Studios, 2003) for PlayStation 2. It compiles the game on your computer from your own disc
 and runs it in a window. It works with the European disc `SCES-51684` only.
 
-Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page; the newest version is 0.1.0. **Nobody has played the port by hand yet**;
+Files are on the [Releases](https://github.com/PipeKnight/wrc-3/releases) page; the newest version is 0.1.1. **Nobody has played the port by hand yet**;
 the table below says what was tested and how.
 
 No game data is included. You need an image of your own disc (`.iso`).
@@ -16,7 +16,7 @@ Everything was tested with programs that press the buttons, on Linux and without
 | --- | --- |
 | Seen working | A whole Single Rally on Novice: Monte Carlo, three stages, with saving between the days, up to the final result. A quick race in Cyprus. Time Trial. A rally and a time loaded from the memory card after a restart |
 | Setup | From the Linux AppImage with a real disc image, and a start with each setting for RecompLauncher |
-| Speed | **Fast enough at normal resolution and at 2x with four weak cores, apart from short drops at 2x. Too slow at 3x and 4x, and with two weak cores.** The game needs 50 frames per second. At the start of a stage, four efficiency cores of an i5-13500 with a strong graphics card average 106 at normal resolution, 73 at 2x, 56 at 3x and 43 at 4x. Two of these cores average 64 at normal resolution and drop to 43. Measured with the coming version 0.1.1; 0.1.0 is slower, at 2x by about a fifth |
+| Speed | **Fast enough at normal resolution and at 2x with four weak cores, apart from short drops at 2x. Too slow at 3x and 4x, and with two weak cores.** The game needs 50 frames per second. At the start of a stage, four efficiency cores of an i5-13500 with a strong graphics card average 106 at normal resolution, 73 at 2x, 56 at 3x and 43 at 4x. Two of these cores average 64 at normal resolution and drop to 43. Measured shortly before 0.1.1; 0.1.0 is slower, at 2x by about a fifth |
 | Not tested by hand | Screen, sound and films, real controllers and wheels |
 | Not tested with a disc | A real Windows PC and a Mac. There the packages were only built, and tested with a made-up program |
 | Not played | The championship, the other rallies, two players, higher difficulties, other languages |

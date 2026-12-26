@@ -1,5 +1,25 @@
 # WRC 3 — status
 
+## 2026-12-26 · What is new in 0.1.1, and how it was checked
+
+Linux, graphics card (RTX 4000 SFF), test build with the patch list of this version. 0.1.0 was built again from its own list for comparison. The game's PAL version, 50 Hz.
+
+- **Vector unit arithmetic** (`vu1-exact-madd`, from Rally Evolved). The console's adder drops all but one bit of the smaller number before it adds; compiled MADD and MSUB cut the
+  exact sum instead. `ps2vusumtest`: 18 million sums, 0 wrong; the old way missed a third. Ten scenes (menu, starts, drives, replays and a result), 100 pictures at 1x: the new build and the
+  reference interpreter differ clearly (more than 24 of 255) in no pixel. The same scenes at 1x and 2x against 0.1.0: at most 0.05 % of the pixels of a picture differ clearly from 0.1.0, nearly all at the edges of things.
+- **The headlamps' light** (`light-receiver-depth`, from Rally Evolved). Not taken: these ten scenes show no dots, and at 1x and 2x the rule changes no pixel in 200 pictures.
+- **Order of the vector programs** (`vu-program-order`). They are read by name and no longer in the order of the folder, so every setup gives the same program.
+- **Slow uploads** (`host-uploads`, new form). The textures change over to ordinary memory too. Two scenes at 1x and 2x, textures slowed on purpose until the log showed the
+  changeover, and always through ordinary memory: 60 of 60 pictures the same, each way. The fault itself has not been seen in this game.
+- **Preparing the graphics card** at the end of the setup. First start with an empty shader cache until the second picture: 47 and 31 s without the step, 1.1 and 1.3 s after it; the step took 27 and 44 s. Busy computer, two runs each,
+  NVIDIA on Linux only.
+- **Sound driver, clock without sound, full screen** (`sound-driver`, `silent-clock`, `fullscreen-guard`). Their tests pass (`ps2startsdltest`, `ps2frameclocktest`, `ps2fullscreentest`).
+  The game fills the height of a 1600x900 screen in full screen, without a window manager and with openbox.
+- **The setup ends as a whole** (`tools/together.py`). When a launcher ended only the first process, the hidden game went on until its last picture. With a made-up program on Linux,
+  twelve ways of ending the setup: two left something before, none now. Windows Python under Wine, setup killed: two programs left before, none now.
+- **Packages.** The Linux packages were built and checked with a made-up program (`tools/check_package.py`): all tests pass.
+- **Not checked:** a real Windows PC, a Mac, a player's screen and sound. The long drives below were not repeated. The speed below was measured shortly before these patches.
+
 ## 2026-12-25 · Speed at 1x to 4x on an idle machine
 
 State for 0.1.1 with `strip-blocks.patch`, start of a stage, 300 pictures a run, no speed limit, efficiency cores of an i5-13500, strong graphics card. The picture goes
