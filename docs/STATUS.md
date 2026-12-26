@@ -42,7 +42,7 @@ address is needed. Tested on the finished setup in a window on a 1600x900 screen
 | Full screen | bars at the sides | 1600x900, filled | bars at the sides |
 | `PS2_GAME_FORMAT=0` | 960x720 | nothing changes | 960x720 |
 
-Not tested: a race in 16:9, Windows and a Mac.
+A quick race started at 4:3 and at 16:9 shows the same shapes; 16:9 shows more at the sides, up to the start light. Not tested: Windows and a Mac.
 
 **Straight to Game.** The profile says `"opens": "game"`. Started from the AppImage with `--direct`, the only window that ever appeared was the game's, after 0.7 s.
 
