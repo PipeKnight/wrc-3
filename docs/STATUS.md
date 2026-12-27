@@ -1,9 +1,20 @@
 # WRC 3 — status
 
-## 2026-12-26 · In work for 0.1.3
+## 2026-12-27 · Version 1.0.0
+
+**How to leave the game.** `patches/start-hint.patch` from the Rally Evolved port shows "F1: menu and quit" once per start, for five seconds after about a second of pictures. Seen at 1280x720 and at 640x480: it stands
+above the logo text and covers nothing. Without a usable graphics card it comes after the note about the card.
+`PS2_START_HINT=0` leaves it out. `ps2padtest` covers the rules.
+
+**Slow seconds in the log.** `patches/slow-seconds.patch`, made for the Enthusia port, in the form of Kaido Battle 2: one line for each second below 95 % of the speed, at most 600.
+
+**The setup goes on without prepared vector programs.** From the Wangan Midnight port. The game is built by then, so a failure or a timeout there no longer ends the setup; the game
+compiles these programs while it runs. A unit test covers a runner that is missing and one that fails.
+
+**Options without `--disc`** take the disc image that the player chose at the first start, on every system. From the Kaido Battle 2 port. Before, a start with only an option stopped with an error.
 
 **New default keys.** `patches/driving-keys.patch` from the Rally Evolved port. The game's page for player 1 names throttle and brake on the right stick as well. Tried in a quick race: right stick up
-speeds the car up, down brakes and reverses, and in the main menu neither does anything; Start and Triangle together pause and go on, and the view stays. R2 is a second handbrake. L2 showed no effect,
+speeds the car up, down brakes and reverses, and in the main menu neither does anything; Start and Triangle together pause and go on, and the view stays. In the menus Triangle goes back, alone and together with Start. R2 is a second handbrake. L2 showed no effect,
 and Select none while the car rolled, so no key is described for them. `ps2padtest` passed: 196 checks, 198 with the racing triggers. Nobody has driven with these keys by hand yet.
 
 **No usable graphics card.** `patches/no-software-card.patch` from the Enthusia port, where a player's computer crashed at the start: Windows had only Microsoft's Basic Render Driver to offer. The
@@ -30,7 +41,7 @@ programs are then interpreted, which is slower; that path was only tested with m
 | Disc | Known from | State |
 | --- | --- | --- |
 | `SCES-51684` 1.01, Europe | own image, 2,924,806,144 bytes | tested |
-| `SCES-51684` 2.00, Europe | public disc database, same size, other contents | accepted from 0.1.3 on, never tried: no copy here |
+| `SCES-51684` 2.00, Europe | public disc database, same size, other contents | accepted from 1.0.0 on, never tried: no copy here |
 | `SLPM-65583`, Japan; `SCES-52684` | public lists | another serial, refused |
 | `SCED-52141`, `SCES-52137` | public lists | demos, refused |
 
