@@ -139,3 +139,4 @@ pad-ports.patch
 pad-list.patch
 wide-game-format.patch
 no-software-card.patch
+driving-keys.patch

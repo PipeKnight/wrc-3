@@ -2,6 +2,10 @@
 
 ## 2026-12-26 · In work for 0.1.3
 
+**New default keys.** `patches/driving-keys.patch` from the Rally Evolved port. The game's page for player 1 names throttle and brake on the right stick as well. Tried in a quick race: right stick up
+speeds the car up, down brakes and reverses, and in the main menu neither does anything; Start and Triangle together pause and go on, and the view stays. R2 is a second handbrake. L2 showed no effect,
+and Select none while the car rolled, so no key is described for them. `ps2padtest` passed: 196 checks, 198 with the racing triggers. Nobody has driven with these keys by hand yet.
+
 **No usable graphics card.** `patches/no-software-card.patch` from the Enthusia port, where a player's computer crashed at the start: Windows had only Microsoft's Basic Render Driver to offer. The
 runner passes over a card that a program only plays. Its own software renderer draws, and a note over the picture and the setup name the cause. Five starts of 200 frames on Linux: without a driver,
 with a software driver, the same asked for by name, with `PS2_GPU_SOFTWARE_ADAPTER=1`, and with an NVIDIA card. The note was seen on a screen and was gone after 12 seconds;
