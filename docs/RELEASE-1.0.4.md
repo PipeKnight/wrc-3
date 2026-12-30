@@ -1,0 +1,45 @@
+**Draft. Version 1.0.4 is not finished, and nothing of it is released.**
+
+- **Windows: you choose where the game goes.** Until now the build tools and the compiled game, about 1.4 GB, went to drive C without asking. The first start now asks for a folder, shows the free space of the drive and suggests one beside the program. Everything is in that one folder, temporary files too, so deleting it removes the game.
+- **An existing installation goes on as it is.** To move it to another drive, hold Shift while you start the program, or start it with `--move`. Memory card, keys, quick saves and logs are copied and compared first; only then the old folder is deleted. `--where` lists where everything is.
+- **From RecompLauncher nothing changes here:** the launcher already keeps the game's files in the game's own folder.
+- **Triggers and pedals use their whole travel.** With `--controls racing-triggers` or `--controls wheel` the car no longer has full throttle or full brakes at about 40 % of the travel.
+
+### Start here
+
+You need an image of your own disc as an `.iso` file: the European disc `SCES-51684`. I tested version 1.01. The setup now also takes version 2.00, but I have no copy of it. If you have one, please tell me how it goes.
+
+- **Windows x64:** [download the portable EXE](https://github.com/PipeKnight/wrc-3/releases/download/v1.0.4/WRC3-Windows-x64.exe), run it and choose the disc image. The Easy Setup ZIP contains the same EXE and the RecompLauncher profile.
+- **Linux x64:** run the [AppImage](https://github.com/PipeKnight/wrc-3/releases/download/v1.0.4/WRC3-Linux-x64.AppImage), or extract the tarball and run `WRC3/AppRun`.
+- **Apple Silicon, macOS 15+:** open the DMG and copy WRC3 to Applications. The app is signed ad hoc, without Apple's notarization.
+
+Windows downloads its build tools on first use, about 320 MB, and so does Linux if the system lacks them; Linux needs Python 3.10+ and curl. macOS needs [build tools](https://github.com/PipeKnight/wrc-3/blob/v1.0.4/README.md#download-and-play). The first start builds the game on your computer. That took between 10 and 35 minutes on a test machine with slow cores that was busy with other work. Later starts go straight to the game.
+
+**Coming from an older version:** the first start sets the game up once more, so keep the disc image at hand. Your memory card, keys and settings stay.
+
+### Driving
+
+| | Keyboard | Controller |
+| --- | --- | --- |
+| Throttle, brake | Up and Down, or W and S | Cross and Square, or the right stick |
+| Steer | Left and Right, or A and D | Left stick or D-pad |
+| Handbrake | Space | Circle or R2 |
+| Gear down, gear up | Q, E | L1, R1 |
+| Change view | C | Triangle |
+| Pause | Esc | Start |
+| Menu of this program: picture, quick saves, keys, quit | F1 | Hold Select, then press Start |
+
+In the menus, Enter chooses and C or Esc goes back. This is the standard layout of the game's own controller menu. For analog triggers, start with `--controls racing-triggers`. If the game is slow, choose 1x under F1, or start with `--scale low-spec`; [measured speeds](https://github.com/PipeKnight/wrc-3/blob/v1.0.4/README.md#what-works-and-what-nobody-has-tested).
+
+### Known limits
+
+- Not tried: the game on a real Windows PC with this version, a Mac, a Steam Deck, AMD and Intel graphics cards.
+- The other limits are those of [1.0.1](https://github.com/PipeKnight/wrc-3/releases/tag/v1.0.1).
+
+If something is wrong, please [open an issue](https://github.com/PipeKnight/wrc-3/issues) with your system, your graphics card and the newest file from the `logs` folder. Please do not post disc data.
+
+The icon is the game's official cover art. It belongs to its owners and is not covered by the MIT licence.
+
+I use AI coding tools to help implement and test the port.
+
+[Setup and controls](https://github.com/PipeKnight/wrc-3/blob/v1.0.4/README.md) · [Tested routes](https://github.com/PipeKnight/wrc-3/blob/v1.0.4/docs/STATUS.md) · [Checks and limitations](https://github.com/PipeKnight/wrc-3/blob/v1.0.4/docs/ACCEPTANCE.md)
