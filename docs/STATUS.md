@@ -1,5 +1,11 @@
 # WRC 3 — status
 
+## After 1.0.3, not released yet
+
+**Travel of triggers and pedals.** The car reacts from pressure 14 and has full throttle from 104 of 255, the brake in the same way (16 gives 4 %, 24 gives 15 to 20 %, 40 gives 37 to 41 %, 64 gives 67 %, 88 gives 88 %). It was measured with recorded pressures from a saved stage in the build of 1.0.2. Up to 1.0.3 more than half of the travel of an analog trigger or pedal
+did nothing. `--controls racing-triggers` and `--controls wheel` now spread the travel over 14 to 104 (`patches/pad-pedal-range.patch`, from my Kaido Battle 2 port). The classic layout keeps its pressures. The controller tests pass in all three
+layouts with and without the range (`ps2padtest`), now also the pedals of a wheel. Nobody has driven with it yet, neither with a real trigger nor with a wheel.
+
 ## After 1.0.2, not released yet
 
 **Vector programs in the setup.** `tools/vu1.py` takes the programs of the second vector unit from the game's memory, one second after power-on, and the build compiles them in: the starts seen while driving WRC 3 and WRC 4, the ones the same programs have in
@@ -362,7 +368,7 @@ decodes, 121,134 random look-ups equal the old search.
   The standings run has the same cycle count; the cold boot differs by 21 cycles of 40 billion, cause not traced.
 - **Self-tests** (`tools/selftest.sh`): saved reverb step sample-exact, 108 IOP thread checks, pad 79 (classic), 90 (racing
   triggers) and 22 (wheel), 0 failed.
-- Not taken: `pad-pedal-range` and multitap (not examined for this game). Achievements: the patch lies in the folder but was
+- Not taken: `pad-pedal-range` (taken after 1.0.3, see above) and multitap (not examined for this game). Achievements: the patch lies in the folder but was
   never applied, so there are none.
 
 ## 2026-12-24 · Two rally stages in a row; the times add up
