@@ -25,6 +25,9 @@ Wine does not run the PowerShell step; the package run on Windows downloads them
 did nothing. `--controls racing-triggers` and `--controls wheel` now spread the travel over 14 to 104 (`patches/pad-pedal-range.patch`, from my Kaido Battle 2 port). The classic layout keeps its pressures. The controller tests pass in all three
 layouts with and without the range (`ps2padtest`), now also the pedals of a wheel. Nobody has driven with it yet, neither with a real trigger nor with a wheel.
 
+**Five patches that save processor time** (`vu1-processor-cleanup`, `vif-quick-commands`, `page-shifts`, `masked-unpack`, `iop-held-blocks`), the same files as in my ports of WRC II Extreme (7273f17) and the first WRC.
+`vu1-cleanup-test-madd` corrects the expectation of one test. The package check runs the tests that belong to them.
+
 ## After 1.0.2, not released yet
 
 **Vector programs in the setup.** `tools/vu1.py` takes the programs of the second vector unit from the game's memory, one second after power-on, and the build compiles them in: the starts seen while driving WRC 3 and WRC 4, the ones the same programs have in
