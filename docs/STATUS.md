@@ -31,6 +31,22 @@ layouts with and without the range (`ps2padtest`), now also the pedals of a whee
 **A picture's data is written straight into memory that the graphics card fetches it from** (`frame-in-place`, from my WRC II Extreme port, 7273f17) instead of being copied there. `PS2_GPU_FRAME_IN_PLACE=0` turns it off; without such memory
 the data is copied as before. `ps2frameplacetest` tries that memory in the package run on every system.
 
+**The exact sums of the vector unit without a choice for each number** (`vu1-madd-no-choice`, from my port of the first WRC, a2eb485).
+
+**All of them together, measured** (31 December 2026, the build without them against the one with them, from two saved states: a start and a stretch with a crowd):
+
+- Pictures: software renderer 20 of 20 the same. NVIDIA card with Vulkan at 1x, 2x and 3x: 120 of 120 the same, and 120 of 120 without the submit thread, as on Windows. The same processor cycles in every run.
+- Processor time a picture, two slow cores of a busy server, median of three rounds in turn (start at 3x: two rounds with the patches, because the queue paused one):
+
+| Scene | 1x | 2x | 3x |
+| --- | --- | --- | --- |
+| Start | 65.4 to 53.0 ms | 77.5 to 66.1 ms | 112.3 to 93.3 ms |
+| Crowd | 74.4 to 61.9 ms | 92.6 to 70.3 ms | 100.2 to 84.1 ms |
+| Crowd, as on Windows | 70.7 to 57.7 ms | 86.0 to 67.6 ms | 99.7 to 87.7 ms |
+
+  That is 12 to 24 % less. What each patch gives alone was not measured here. Whether the game holds 50 pictures a second on two slow cores is not shown.
+- Not run: Direct3D 12 or Metal with a real graphics card, and a whole stage. After the update the setup compiles the game and its vector programs again, as after every change of the patches.
+
 ## After 1.0.2, not released yet
 
 **Vector programs in the setup.** `tools/vu1.py` takes the programs of the second vector unit from the game's memory, one second after power-on, and the build compiles them in: the starts seen while driving WRC 3 and WRC 4, the ones the same programs have in
