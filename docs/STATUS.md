@@ -28,6 +28,9 @@ layouts with and without the range (`ps2padtest`), now also the pedals of a whee
 **Five patches that save processor time** (`vu1-processor-cleanup`, `vif-quick-commands`, `page-shifts`, `masked-unpack`, `iop-held-blocks`), the same files as in my ports of WRC II Extreme (7273f17) and the first WRC.
 `vu1-cleanup-test-madd` corrects the expectation of one test. The package check runs the tests that belong to them.
 
+**A picture's data is written straight into memory that the graphics card fetches it from** (`frame-in-place`, from my WRC II Extreme port, 7273f17) instead of being copied there. `PS2_GPU_FRAME_IN_PLACE=0` turns it off; without such memory
+the data is copied as before. `ps2frameplacetest` tries that memory in the package run on every system.
+
 ## After 1.0.2, not released yet
 
 **Vector programs in the setup.** `tools/vu1.py` takes the programs of the second vector unit from the game's memory, one second after power-on, and the build compiles them in: the starts seen while driving WRC 3 and WRC 4, the ones the same programs have in
