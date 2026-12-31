@@ -50,6 +50,13 @@ the data is copied as before. `ps2frameplacetest` tries that memory in the packa
 **Compilers after the end, Linux and macOS.** The compilers that translate code while the game plays went on after the game was closed or had crashed, and slowed the computer until they were done. Now they end with it (`exit-compilers`, from ps2-native-recomp ad607f9 and 1c886f8). Seen in WRC 3 with software Vulkan: closed while it compiled, three compilers were left before and none now, and the game was gone 0.2 s after its last line; killed, two before and none now.
 `ps2exitcompilerstest` runs in the package check. Not tested: a real crash; macOS only by that test.
 
+**A failed setup says why.** Its last lines name the reason, the first error of the build and, if so, a program that Windows or a virus scanner stopped, a drive without programs, a lack of memory or less than 500 MB of free space. The same lines end the newest `logs/setup-*.log`,
+which RecompLauncher sends with a report. `tools/failure.py` and `tests/test_failure.py` are those of my Rumble Racing port (0406719), with the idea and the error codes of Windows from my WRC: Rally Evolved. A runner that is gone or may not start now ends the setup; before,
+a virus scanner that removed it went unnoticed until later. GitHub's Windows runs the finished EXE into a build that fails and into tools that cannot be installed. The codes of Windows for blocked programs are only simulated; nobody has tried a real virus scanner.
+
+**A disc image that was cut off is refused.** The setup compares the image with the end of the last file on the disc and names the file and both sizes. Before, such a copy started and the game waited for ever at the first file behind its end. The check is that of my Kaido Racer port;
+empty sectors missing at the end of a copy are no fault.
+
 ## 2026-12-31 · Version 1.0.3, published
 
 1.0.3 is out since 31 December 2026, built from `761ceb0`. The published files were downloaded again and are the checked ones, byte for byte. What was checked is below.
