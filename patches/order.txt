@@ -158,6 +158,7 @@ exit-compilers.patch
 ee-live-resume.patch
 auto-compiling.patch
 helper-wait.patch
+disc-beside.patch
 f1-display-settings.patch
 window-size-format.patch
 window-size-game-wide.patch
