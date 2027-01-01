@@ -1,6 +1,13 @@
 # WRC 3 — status
 
-## After 1.0.3, not released yet
+## Since 1.0.4, not released yet
+
+Nothing so far.
+
+## 2027-01-01 · Version 1.0.4, published
+
+Built from `1d72d2e`. Checked on Linux with the real disc: the update over the published 1.0.3 keeps card, keys and quick save, 68 of 68 pictures of a saved game are the same; a drive of 26 seconds has the same pictures and sound; ten starts with the settings
+of RecompLauncher, a setup that fails and the finished Windows program under Wine passed. Not tested: real Windows, AMD or Intel cards, the Mac package beyond its files, a start from RecompLauncher itself. What is new since 1.0.3:
 
 **Choice of the folder on Windows.** The first start asks where the game's files go; before, they went to `%LOCALAPPDATA%` on drive C. `packaging/GameFolder.cs` and `tests/windows_folder.py` are those of my The Fast and the Furious port (7339adb, bfea995).
 The program looks beside itself, then for the noted folder, then at the place of the older versions, which stays in use without a question. `--move` or Shift at the start moves everything, `--where` lists it. With `--data-dir`, as RecompLauncher starts the game,
