@@ -156,3 +156,4 @@ frame-in-place.patch
 vu1-madd-no-choice.patch
 exit-compilers.patch
 ee-live-resume.patch
+auto-compiling.patch
