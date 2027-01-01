@@ -2,7 +2,12 @@
 
 ## Since 1.0.4, not released yet
 
-Nothing so far.
+- **The long translation goes on where the setup was interrupted.** It compiles a few very big libraries, ten minutes to an hour, and began again from nothing each time. `patches/ee-live-resume.patch` names the files after what they are made from and no longer after
+  the time of day, so that a compiler cache can know them, and notes a checksum with every finished file and library. `tools/desktop.py` keeps the folder; only what agrees with its checksum is used again. In the game itself nothing of an interrupted
+  translation is kept, as before. The bar now moves with every big library; it stood still after the first. `ps2resumetest` needs no game and no compiler, and the check of the packages runs it on all three systems.
+  Seen with the real disc on Linux, without a compiler cache: ended by force after 1,050 seconds, after the first stage was translated, it was ready in the second part (669 seconds). Both libraries of the first part were used
+  again and no program went on alone. A saved game then gave the same 68 pictures as in 1.0.4, and nothing was translated again. A stop in the middle of a library was tried in WRC 4, which has the same change.
+  **Open:** sound, and the same on Windows.
 
 ## 2027-01-01 · Version 1.0.4, published
 
